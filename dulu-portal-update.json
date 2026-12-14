@@ -1,8 +1,8 @@
 
 {
-  "versionCode": 5,
-  "versionName": "Maintenance",
+  "versionCode": 4,
+  "versionName": "2.0",
   "downloadUrl": "https://t.me/dulubots",
   "telegramUrl": "https://t.me/dulubots",
-  "releaseNotes": "DULU PORTAL is temporarily under maintenance. We are fixing some bugs and improving stability. Please wait for the next announcement on our Telegram channel. Sorry for the inconvenience."
+  "releaseNotes": "Normal update."
 }
