@@ -1,20 +1,7 @@
-{
+{{
   "versionCode": 6,
   "versionName": "OB56 Update",
-  "forceUpdate": true,
+  "forceUpdate": false,
   "downloadUrl": "https://t.me/dulubots",
-  "message": "A new version of DULU PORTAL is now available!",
-  "updateTitle": "DULU PORTAL – OB56 Update",
-  "updateDescription": "We are working hard to bring you the latest improvements and compatibility updates for OB56.",
-  "releaseNotes": [
-    "Updated for the latest OB56 release.",
-    "Improved app stability and performance.",
-    "Fixed minor bugs and unexpected errors.",
-    "Improved update notification system.",
-    "Enhanced user experience."
-  ],
-  "instructions": "Please download and install the latest version to continue using DULU PORTAL.",
-  "supportMessage": "If you experience any issues during installation or usage, please contact our official support channel.",
-  "channelName": "DULU PORTAL OFFICIAL",
-  "copyright": "© 2026 DULU PORTAL. All Rights Reserved."
+  "message": "DULU PORTAL is currently under development for the latest OB56 update. Our team is working hard to complete the update and improve overall performance. The update is not ready yet. Please wait patiently and stay tuned for further announcements. Thank you for your support!"
 }
