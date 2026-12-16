@@ -1,7 +1,22 @@
-{{
-  "versionCode": 7,
+
+{
+  "versionCode": 6,
   "versionName": "OB56 Update",
   "forceUpdate": false,
   "downloadUrl": "https://t.me/dulubots",
-  "message": "DULU PORTAL is currently under development for the latest OB56 update. Our team is working hard to complete the update and improve overall performance. The update is not ready yet. Please wait patiently and stay tuned for further announcements. Thank you for your support!"
+  "telegramUrl": "https://t.me/dulubots",
+  "message": "The DULU PORTAL team is currently working on the latest OB56 update. Development is still in progress, and the update is not ready yet. We are working hard to bring you the new version as soon as possible. Please stay patient and stay tuned for the official release!",
+  "updateTitle": "DULU PORTAL – OB56 Update",
+  "updateDescription": "Our development team is working on the latest OB56 update to improve compatibility, stability, and overall performance. The update will be released soon!",
+  "releaseNotes": [
+    "OB56 update development is currently in progress.",
+    "Working on the latest compatibility improvements.",
+    "Performance and stability improvements are in progress.",
+    "Bug fixes and optimizations are being worked on.",
+    "Official release coming soon!"
+  ],
+  "instructions": "The update is not available for download yet. Please wait for the official release announcement.",
+  "supportMessage": "For official announcements, updates, and support, visit our Telegram channel.",
+  "channelName": "DULU PORTAL OFFICIAL",
+  "copyright": "© 2026 DULU PORTAL. All Rights Reserved."
 }
